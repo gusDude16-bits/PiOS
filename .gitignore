@@ -1,0 +1,50 @@
+# Arquivos de compilação e objetos (C/C++/Assembly):
+
+*.o
+*.obj
+*.a
+*.lib
+*.iso
+*.bin
+*.img
+*.flp
+*.sys
+
+# Arquivos de Linkagem e Mapas:
+
+*.map
+*.ld
+*.out
+
+# Ferramentas de Build (CMake / Make):
+
+Makefile.user
+.cmake/
+CMakeCache.txt
+CMakeFiles/
+CMakeSettings.json
+build/
+dist/
+
+# Maquinas virtuais
+
+*.log
+bochsout.txt
+qemu.log
+vbox.log
+
+# Arquivos de estado e discos virtuais
+
+*.vmdk
+*.vdi
+*.vhd
+*.qcow2
+
+# Debugg e IDEs
+
+.vscode/
+.idea/
+*.swp
+*.swo
+.gdb_history
+.gdbinit
